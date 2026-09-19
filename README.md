@@ -32,13 +32,8 @@ For the colour scheme, I went with a dark blue to make it feel industrial and te
 - `#FFFFF` used for secondary text.
 - `#E0FFFF` used for secondary highlights.
 
-![screenshot](src/documentation/mekanismwikipalette.png)
-
 ### Typography
 The font used primarily on this website is [Saira Condensed.](https://fonts.google.com/specimen/Saira) I chose this font specifically because it closely matches what the creator chose for his logo. It also encapsulates the feeling of "tech" and "sci-fi" with it's harsh edges and tall line-height. This is used for all texts, and should the user's browser not support it, it defaults to Tahoma and Verdana as the backups.
-
-
-![screenshot](src/documentation/mekanismblacklogo.png)
 
 ## Features
 
